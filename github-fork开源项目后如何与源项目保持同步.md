@@ -1,5 +1,7 @@
 http://blog.csdn.net/pan12jian/article/details/25324451
+
 很多对开源社区感兴趣的同学都会有这问题，github上fork了源码后，自己账号下的源代码不会随着社区更新而更新。但是社区代码更新特别快，需要随时保持与官方代码同步。下面是我fork spark项目的例子。
+
 1.在自己的github 上fork apache spark项目。然后clone到本地
 git clone https://github.com/pjopensource/spark.git
 
